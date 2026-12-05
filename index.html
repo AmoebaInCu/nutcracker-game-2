@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Nutcracker: The Snow Decides</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="modulepreload" href="js/main.js">
+  <link rel="modulepreload" href="js/config.js">
+  <link rel="modulepreload" href="js/assets.js">
+  <link rel="modulepreload" href="js/input.js">
+  <link rel="modulepreload" href="js/player.js">
+  <link rel="preload" as="image" href="assets/sprites/player.webp">
+  <link rel="preload" as="image" href="assets/backgrounds/village.webp">
+</head>
+<body>
+  <div id="game-wrapper">
+    <canvas id="game" width="1280" height="720"></canvas>
+    <div id="loading-screen">
+      <h1>THE NUTCRACKER</h1>
+      <p>The Snow Decides</p>
+      <div id="loading-track"><div id="loading-bar"></div></div>
+      <small id="loading-text">Загрузка…</small>
+    </div>
+  </div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
